@@ -1,13 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "0.14.0",
-  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/h/zezo_app.2.apk",
-  "assetId": 808245444,
-  "sha256": "2f8b33763f512e50e1c5d0f57454bdd01bee2c37c72592e0f238ca8b86e12484",
+  "versionCode": 43,
+  "versionName": "0.17.0",
+  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/h/zezo_app.apk",
+  "assetId": 812501574,
+  "sha256": "31ab1d4c9c05f347422c71771e602ec33be27d4b5402dfbf46e57b07c28a9bc9",
   "releaseNotes": [
-    "صفحة الأجهزة المتصلة: العدد والأسماء والـIP",
-    "فحص السرعة بقى 5 صفحات، ومهلة الصفحة 30 ثانية، والنتيجة الجزئية بتتحفظ",
-    "دعم كود تحديث للريبو الخاص",
-    "قفل وضع debug في النسخة المنشورة"
+    "الأدمن على نفس الواي فاي من غير سيرفر (تجريبي)",
+    "الكاميرا بتختار ماك الواي فاي مش البلوتوث (تجريبي)",
+    "إصلاح مدة المؤقت، والبحث في 2.4 و5G وLAN",
+    "ثيمات جديدة وصفحة حظر المواقع",
+    "تجميع ماكات نفس الاسم، وإشعارات بعد العمليات"
   ]
 }
