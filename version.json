@@ -1,14 +1,13 @@
 {
-  "versionCode": 43,
-  "versionName": "0.17.0",
-  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/h/zezo_app.apk",
-  "assetId": 812501574,
-  "sha256": "31ab1d4c9c05f347422c71771e602ec33be27d4b5402dfbf46e57b07c28a9bc9",
+  "versionCode": 44,
+  "versionName": "0.18.0",
+  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/u/zezo_app.apk",
+  "assetId": 814606972,
+  "sha256": "b2cb5e18da452cd5d1177369e6940a9071379e3f3e456e75a9a6e08af7958746",
   "releaseNotes": [
-    "الأدمن على نفس الواي فاي من غير سيرفر (تجريبي)",
-    "الكاميرا بتختار ماك الواي فاي مش البلوتوث (تجريبي)",
-    "إصلاح مدة المؤقت، والبحث في 2.4 و5G وLAN",
-    "ثيمات جديدة وصفحة حظر المواقع",
-    "تجميع ماكات نفس الاسم، وإشعارات بعد العمليات"
+    "الخروج من الراوتر بعد العمليات (محاولة لحل رفض الدخول)",
+    "تحذير لما مدة المؤقت تبقى أقصر من وقت التنفيذ",
+    "خلفيات جديدة وثيمات Liquid Glass زيادة",
+    "قارئ الكاميرا بيتطلب تنزيله مع التثبيت"
   ]
 }
