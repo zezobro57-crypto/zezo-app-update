@@ -1,13 +1,14 @@
 {
-  "versionCode": 44,
-  "versionName": "0.18.0",
-  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/u/zezo_app.apk",
-  "assetId": 814606972,
-  "sha256": "b2cb5e18da452cd5d1177369e6940a9071379e3f3e456e75a9a6e08af7958746",
+  "versionCode": 49,
+  "versionName": "0.20.3",
+  "apkUrl": "https://github.com/zezobro57-crypto/zezo-app-update/releases/download/0.20.3/zezo_app.apk",
+  "assetId": 824443820,
+  "sha256": "732822bde471fe1a4fdd9481e6dee720a07235a2e9049586926ab29c11b168c3",
   "releaseNotes": [
-    "الخروج من الراوتر بعد العمليات (محاولة لحل رفض الدخول)",
-    "تحذير لما مدة المؤقت تبقى أقصر من وقت التنفيذ",
-    "خلفيات جديدة وثيمات Liquid Glass زيادة",
-    "قارئ الكاميرا بيتطلب تنزيله مع التثبيت"
+    "خطوات إعداد لكل تليفون أول ما تفتح التطبيق",
+    "🩺 فحص التوافق لأندرويد 15 وما بعده",
+    "خانة نوع الراوتر (G83 أو فايبر تاني)",
+    "ربط تليجرام للموافقات (محتاج إعداد)",
+    "الأدمن على نفس الواي فاي"
   ]
 }
